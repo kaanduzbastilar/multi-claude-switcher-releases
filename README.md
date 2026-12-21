@@ -4,7 +4,7 @@
 
 Keep Claude Desktop accounts in separate profiles on Windows and macOS. Sync local Code conversations between the profiles you choose.
 
-**[Download the latest release](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 installer · 0.17.1](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.17.1/Multi-Claude-Switcher_0.17.1_windows_setup.exe) · [Universal macOS ZIP · 0.17.1](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.17.1/Multi-Claude-Switcher_0.17.1_macos.zip)
+**[Download the latest release](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 installer · 0.17.2](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.17.2/Multi-Claude-Switcher_0.17.2_windows_setup.exe) · [Universal macOS ZIP · 0.17.2](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.17.2/Multi-Claude-Switcher_0.17.2_macos.zip)
 
 <img src="assets/profiles.png" width="396" alt="App preview using sample accounts" />
 
@@ -31,27 +31,29 @@ Coming from a private build? On Windows the old button needs GitHub CLI signed i
 2. Select **Add another account** to sign in. Save your work before switching. Switcher closes Claude and reopens it with the chosen profile.
 3. Verify profiles and enable **Auto Sync** only if these accounts may share project data. Sync covers local Code history on the same computer. Chat and Cowork are outside its scope.
 
-## Trusted devices and automatic sync · 0.17.1
+## Trusted devices and automatic sync · 0.17.2
 
-Install 0.17.1 or later on both computers. Join the same trusted local network. Open **Code → Shared Conversation Library → Devices & sync** on both. Choose the IPv4 address on that network, select **Enable nearby devices** and then **Pair device**.
+Install 0.17.2 or later on both computers. Join the same trusted local network. Open **Code → Shared Conversation Library → Devices & sync** on both. Choose the IPv4 address on that network, select **Enable nearby devices** and then **Pair device**.
 
 ### First transfer to an empty account
 
-Sign in to Claude Desktop on the new computer. No Code chat or message is required. Install 0.17.1 on both computers. Choose a transfer mode before confirming the pairing.
+Sign in to Claude Desktop on the new computer. No Code chat or message is required. Install 0.17.2 on both computers. Choose a transfer mode before confirming the pairing.
 
-1. On the old computer, select **Share projects from this computer** and review the checked projects. All eligible projects start checked. Shared replies from selected profiles for the same folder are sent once.
+1. On the old computer, choose **Share projects from this computer**. Open a project and select individual chats. New pairings start with no chats selected. Future saved replies in selected chats sync automatically. To include every chat in the project, enable **All chats, including future chats**.
 2. On the new computer, select **Receive on this computer** and the destination account. Use **Switcher Projects** in your home folder or **Choose parent folder…**. Allow folder creation.
 3. Compare the device IDs and approve pairing. Downloads start automatically. Keep the sender and both Switcher apps running. Encrypted batches wait while Claude Desktop or Code is open on the receiver. Quit both on the receiver to import and reopen Claude after the import finishes.
 4. If already paired, open **Trusted devices → Set up project transfer**. Save sharing on the source first. On the receiver you can select one shared project and choose **Use an existing folder for one project…** to map it directly. Select **Apply transfer mode**.
 
-This mode sends existing and future saved replies from the source to the receiver. Project files stay on the original computer. Generated folder names include a short ID to separate projects with matching names. **Pair only** keeps sharing off. If the account or organization cannot be identified, reopen Claude with the correct account. For file imports into an empty account, use **Import file → Choose local folder…**.
+**To add chats later**, check more conversations on the same screen and select **Apply transfer mode**. Existing whole-project shares stay active after upgrading. Use **Clear selection** before choosing individual chats to replace them. **Stop project transfer** stops future transfers. Previously downloaded files and chats remain on the receiving computer. Manual sends and two-way project sync work separately.
+
+This mode sends existing and future saved replies in selected chats from the source to the receiver. Project files stay on the original computer. Generated folder names include a short ID to separate projects with matching names. **Pair only** keeps sharing off. If the account or organization cannot be identified, reopen Claude with the correct account. For file imports into an empty account, use **Import file → Choose local folder…**.
 
 ### Pairing and two-way sync for a single project
 
 1. Select the other computer in the list and enter its **six-digit code** on one computer. Pairing lasts ten minutes. Start a new pairing after five failed attempts.
 2. To **pair by phone**, scan the first computer’s QR with the phone camera. On the local page, select **Take QR photo** and photograph the second computer’s QR. Select **Send pairing request** on the first computer. The phone sends the QR photo to the first computer for processing. Neither computer needs a camera.
 3. Compare the displayed IDs before selecting **Trust this device** on the receiver. Trusted computers and their online status are listed here. Pairing persists across restarts.
-4. On each computer, select the local account and project you want to share with this device. For two-way sync, choose one project per computer. Enable **Automatically sync this project** on both sides and select **Save sharing**. Existing saved chats are included. For manual delivery only, leave auto sync off and use **Send selected chats**.
+4. On each computer, select the local account and project you want to share with this device. For two-way sync, choose one project per computer. Enable **Sync every chat in this project both ways** on both sides and select **Save sharing**. Existing saved chats are included. For manual delivery only, leave auto sync off and use **Send selected chats**.
 5. While Switcher is running, it checks for saved replies about once a minute. While Claude is open on the receiver, one encrypted batch waits for Claude Desktop and Code to close before import. Both computers must be reachable for further deliveries. New replies may appear as separate versions. Deletions, pending messages, sign-ins and project files do not sync.
 
 **Network and privacy** · Off by default. Only enable on trusted networks. Discovery uses UDP 41717 and device connections use TCP 41718. Your device name and ID appear during pairing. The phone page uses temporary local HTTP. Keep QR codes private. Devices verify each other’s keys over TLS. Automatic archives are encrypted to the recipient’s age key. Keep `.multi-claude-switcher/devices` private because it holds device settings and private keys. Uncheck and save to pause sync. **Forget device** removes the pairing and pending automatic batch. It leaves imported chats in place. If your local address changes, turn nearby devices off and back on with the new address. Use encrypted file transfer if guest Wi-Fi or firewall rules prevent communication.
