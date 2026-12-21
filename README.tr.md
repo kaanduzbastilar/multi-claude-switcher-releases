@@ -4,7 +4,7 @@
 
 Windows ve macOS’ta Claude Desktop hesaplarını ayrı profillerde yönet. İzin verdiğin profiller arasında yerel Code sohbetlerini eşitle.
 
-**[Son sürümü indir](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 kurucu · 0.17.3](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.17.3/Multi-Claude-Switcher_0.17.3_windows_setup.exe) · [macOS Intel ve Apple Silicon · 0.17.3](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.17.3/Multi-Claude-Switcher_0.17.3_macos.zip)
+**[Son sürümü indir](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 kurucu · 0.18.0](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.18.0/Multi-Claude-Switcher_0.18.0_windows_setup.exe) · [macOS Intel ve Apple Silicon · 0.18.0](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.18.0/Multi-Claude-Switcher_0.18.0_macos.zip)
 
 <img src="assets/profiles.png" width="396" alt="Örnek hesaplarla uygulama ekranı" />
 
@@ -19,6 +19,14 @@ Windows ve macOS’ta Claude Desktop hesaplarını ayrı profillerde yönet. İz
 
 Windows kurucusu imzasızdır. Mac uygulaması ad hoc imzalıdır ve Apple noter onayı yoktur.
 
+Windows’ta Başlat menüsünden veya masaüstünden **Multi-Claude Switcher** kısayolunu aç. Uygulama çalışıyorsa aynı panel açılır.
+
+## Proje adları ve son aktarım
+
+Yeni projeler okunabilir adlarla gelir. Örneğin iki ayrı Ventra projesi için ikinci klasör `Ventra (2)` olur. **Güvenilir cihazlar → Yerel proje adları** bölümünde otomatik alınan projelerin görünen adını değiştirebilirsin. Eski Claude klasörleri ve sohbet bağlantıları yerinde kalır. Tek projeyi mevcut bir klasöre almak için eşleştirme ayarlarında o klasörü seç. Aktarım proje dosyalarını kopyalamaz.
+
+Alıcıda son başarılı içe aktarma saati görünür. Cihazları eşleştirdikten sonra göndericide paylaşılacak sohbetleri seç, alıcıda otomatik almayı ayarla.
+
 ## Güncellemeler
 
 0.16.0’dan itibaren GitHub hesabı gerekmez. Windows açılışta ve altı saatte bir yeni sürüm arar, doğruladıktan sonra otomatik yükler. Mac aynı aralıklarla denetler ve bildirim gösterir. Her iki sistemde de yeni sürümü hemen yüklemek için **Ayarlar → Güncellemeleri denetle** seçeneğini kullan. Mac’te uygulamanın bulunduğu klasöre yazma izni gerekir.
@@ -31,13 +39,13 @@ Eski özel Windows sürümünde güncelleme düğmesi için GitHub CLI üzerinde
 2. **Başka hesap ekle** ile giriş yap. Hesap geçişi öncesi çalışmanı kaydet. Switcher, Claude’u kapatıp seçtiğin profille açar.
 3. Yalnızca aynı proje verilerini paylaşmaya yetkili hesapları doğrula ve istersen **Otomatik eşitleme** seçeneğini aç. Eşitleme aynı bilgisayardaki yerel Code geçmişini kapsar. Chat ve Cowork kapsam dışıdır.
 
-## Güvenilir cihazlar ve otomatik eşitleme · 0.17.3
+## Güvenilir cihazlar ve otomatik eşitleme · 0.18.0
 
-Her iki bilgisayarda da 0.17.3 veya üzeri gerekir. Aynı güvenilir yerel ağa bağlan. Her cihazda **Code → Ortak sohbet arşivi → Cihazlar ve eşitleme** bölümüne gir. Aynı ağdaki IPv4 adresini seçip **Yakındaki cihazları etkinleştir → Cihaz eşleştir** düğmelerine bas.
+Her iki bilgisayarda da 0.18.0 veya üzeri gerekir. Aynı güvenilir yerel ağa bağlan. Her cihazda **Code → Ortak sohbet arşivi → Cihazlar ve eşitleme** bölümüne gir. Aynı ağdaki IPv4 adresini seçip **Yakındaki cihazları etkinleştir → Cihaz eşleştir** düğmelerine bas.
 
 ### Boş hesapla ilk aktarım
 
-Yeni bilgisayarda Claude Desktop’a giriş yap. Code sohbeti başlatman veya mesaj göndermen gerekmez. Her iki bilgisayarda da 0.17.3 kullan. Cihaz eşleştirirken onay vermeden önce aktarım modunu seç.
+Yeni bilgisayarda Claude Desktop’a giriş yap. Code sohbeti başlatman veya mesaj göndermen gerekmez. Her iki bilgisayarda da 0.18.0 kullan. Cihaz eşleştirirken onay vermeden önce aktarım modunu seç.
 
 1. Eski bilgisayarda **Bu bilgisayardan gönder** seçeneğini aç. Proje adına tıkla ve istediğin sohbetleri seç. Yeni eşleştirmelerde liste boş başlar. Seçilen sohbetlerin sonraki kayıtlı yanıtları da otomatik gider. Tüm projeyi paylaşmak için **Sonradan açılacaklar dahil tüm sohbetler** kutusunu ayrıca işaretle.
 2. Yeni bilgisayarda **Bu bilgisayara al** önerisini ve ilk aktarım hesabını kontrol et. Varsayılan konum kullanıcı klasöründeki **Switcher Projects** klasörüdür. İstersen **Ana klasör seç…** ile başka bir konum belirle. Proje klasörlerinin oluşturulmasına izin ver.

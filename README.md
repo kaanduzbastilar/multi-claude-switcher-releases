@@ -4,7 +4,7 @@
 
 Keep Claude Desktop accounts in separate profiles on Windows and macOS. Sync local Code conversations between the profiles you choose.
 
-**[Download the latest release](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 installer · 0.17.3](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.17.3/Multi-Claude-Switcher_0.17.3_windows_setup.exe) · [Universal macOS ZIP · 0.17.3](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.17.3/Multi-Claude-Switcher_0.17.3_macos.zip)
+**[Download the latest release](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 installer · 0.18.0](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.18.0/Multi-Claude-Switcher_0.18.0_windows_setup.exe) · [Universal macOS ZIP · 0.18.0](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.18.0/Multi-Claude-Switcher_0.18.0_macos.zip)
 
 <img src="assets/profiles.png" width="396" alt="App preview using sample accounts" />
 
@@ -19,6 +19,14 @@ Install [Claude Desktop](https://claude.com/download) and sign in first.
 
 The Windows installer is unsigned. The Mac app is ad hoc signed and has no Apple notarization.
 
+On Windows, use the Start menu or desktop shortcut to open the panel, including when Switcher is already running.
+
+## Project names and last import
+
+New imports use readable folder names. A second Ventra project gets its own folder, `Ventra (2)`. Use **Trusted devices → Local project names** to change the display name for an automatic import. Existing Claude paths and chat links stay intact. For a single project, select an existing destination folder during setup. Transfers do not copy source files.
+
+The receiver shows the last successful import time. After pairing, select chats on the sender and configure automatic receiving on the destination.
+
 ## Updates
 
 From 0.16.0 on, updates require no GitHub account. Windows checks at startup and every six hours and installs verified updates automatically. macOS checks on the same schedule and notifies you. Choose **Settings → Check for updates** to install an available update on either system. The Mac app needs a writable parent folder.
@@ -31,13 +39,13 @@ Coming from a private build? On Windows the old button needs GitHub CLI signed i
 2. Select **Add another account** to sign in. Save your work before switching. Switcher closes Claude and reopens it with the chosen profile.
 3. Verify profiles and enable **Auto Sync** only if these accounts may share project data. Sync covers local Code history on the same computer. Chat and Cowork are outside its scope.
 
-## Trusted devices and automatic sync · 0.17.3
+## Trusted devices and automatic sync · 0.18.0
 
-Install 0.17.3 or later on both computers. Join the same trusted local network. Open **Code → Shared Conversation Library → Devices & sync** on both. Choose the IPv4 address on that network, select **Enable nearby devices** and then **Pair device**.
+Install 0.18.0 or later on both computers. Join the same trusted local network. Open **Code → Shared Conversation Library → Devices & sync** on both. Choose the IPv4 address on that network, select **Enable nearby devices** and then **Pair device**.
 
 ### First transfer to an empty account
 
-Sign in to Claude Desktop on the new computer. No Code chat or message is required. Install 0.17.3 on both computers. Choose a transfer mode before confirming the pairing.
+Sign in to Claude Desktop on the new computer. No Code chat or message is required. Install 0.18.0 on both computers. Choose a transfer mode before confirming the pairing.
 
 1. On the old computer, choose **Share projects from this computer**. Open a project and select individual chats. New pairings start with no chats selected. Future saved replies in selected chats sync automatically. To include every chat in the project, enable **All chats, including future chats**.
 2. On the new computer, review **Receive on this computer** and the suggested account for the first import. Use **Switcher Projects** in your home folder or **Choose parent folder…**. Allow folder creation.
