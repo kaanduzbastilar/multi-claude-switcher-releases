@@ -4,7 +4,7 @@
 
 Keep Claude Desktop accounts in separate profiles on Windows and macOS. Sync local Code conversations between the profiles you choose.
 
-**[Download the latest release](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 installer · 0.16.0](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.16.0/Multi-Claude-Switcher_0.16.0_windows_setup.exe) · [Universal macOS ZIP · 0.16.0](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.16.0/Multi-Claude-Switcher_0.16.0_macos.zip)
+**[Download the latest release](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 installer · 0.17.0](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.17.0/Multi-Claude-Switcher_0.17.0_windows_setup.exe) · [Universal macOS ZIP · 0.17.0](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.17.0/Multi-Claude-Switcher_0.17.0_macos.zip)
 
 <img src="assets/profiles.png" width="396" alt="App preview using sample accounts" />
 
@@ -31,7 +31,19 @@ Coming from a private build? On Windows the old button needs GitHub CLI signed i
 2. Select **Add another account** to sign in. Save your work before switching. Switcher closes Claude and reopens it with the chosen profile.
 3. Verify profiles and enable **Auto Sync** only if these accounts may share project data. Sync covers local Code history on the same computer. Chat and Cowork are outside its scope.
 
-## Move Code chats to another computer · 0.16.0
+## Trusted devices and automatic sync · 0.17.0
+
+Install 0.17.0 or later on both computers. Join the same trusted local network. Open **Code → Shared Conversation Library → Devices & sync** on both. Choose the IPv4 address on that network, select **Enable nearby devices** and then **Pair device**.
+
+1. Select the other computer in the list and enter its **six-digit code** on one computer. Pairing lasts ten minutes. Start a new pairing after five failed attempts.
+2. To **pair by phone**, scan the first computer’s QR with the phone camera. On the local page, select **Take QR photo** and photograph the second computer’s QR. Select **Send pairing request** on the first computer. The phone sends the QR photo to the first computer for processing. Neither computer needs a camera.
+3. Compare the displayed IDs before selecting **Trust this device** on the receiver. Trusted computers and their online status are listed here. Pairing persists across restarts.
+4. On each computer, select the local account and project you want to share with this device. Choose one project per computer for this pairing. Enable **Automatically sync this project** on both sides and select **Save sharing**. Existing saved chats are included. For manual delivery only, leave auto sync off and use **Send selected chats**.
+5. While Switcher is running, it checks for saved replies about once a minute. While Claude is open on the receiver, one encrypted batch waits for Claude Desktop and Code to close before import. Both computers must be reachable for further deliveries. New replies may appear as separate versions. Deletions, pending messages, sign-ins and project files do not sync.
+
+**Network and privacy** · Off by default. Only enable on trusted networks. Discovery uses UDP 41717 and device connections use TCP 41718. Your device name and ID appear during pairing. The phone page uses temporary local HTTP. Keep QR codes private. Devices verify each other’s keys over TLS. Automatic archives are encrypted to the recipient’s age key. Keep `.multi-claude-switcher/devices` private because it holds device settings and private keys. Uncheck and save to pause sync. **Forget device** removes the pairing and pending automatic batch. It leaves imported chats in place. If your local address changes, turn nearby devices off and back on with the new address. Use encrypted file transfer if guest Wi-Fi or firewall rules prevent communication.
+
+## One-time chat transfer
 
 Windows setup offers English and Turkish. On both computers, open the project in Code, get a reply and verify the profile in Switcher. Open **Code → Shared Conversation Library**.
 
@@ -40,7 +52,7 @@ Windows setup offers English and Turkish. On both computers, open the project in
 - On the sender, open **Send to PC**. Scan the QR with your camera, choose an image or paste the code. Camera frames stay on the device and are never saved. A dot marks the account active when the code was created. Select a destination and chats, encrypt and send. Share the passphrase separately.
 - On the receiver, select **Check for delivery**. Files arrive under `.multi-claude-switcher/inbox` in your home folder. Close Claude Desktop and Code on the receiver before importing.
 
-You initiate each transfer. Sign-ins, project files, waiting queues and unfinished replies stay on the source computer. Saved messages may contain sensitive text and tool output.
+You initiate each one-time transfer. Sign-ins, project files, waiting queues and unfinished replies stay on the source computer. Saved messages may contain sensitive text and tool output.
 
 ## Privacy and message delivery
 
