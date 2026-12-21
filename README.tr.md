@@ -23,6 +23,17 @@ Windows ve macOS’ta Claude Desktop hesaplarını ayrı profillerde yönet. İz
 2. **Başka hesap ekle** ile giriş yap. Hesap geçişi öncesi çalışmanı kaydet. Switcher, Claude’u kapatıp seçtiğin profille açar.
 3. Yalnızca aynı proje verilerini paylaşmaya yetkili hesapları doğrula ve istersen **Otomatik eşitleme** seçeneğini aç. Eşitleme aynı bilgisayardaki yerel Code geçmişini kapsar. Chat ve Cowork kapsam dışıdır.
 
+## Code sohbetlerini başka bilgisayara taşıma · 0.16.0
+
+Windows kurulumunda Türkçe veya İngilizce seçebilirsin. Her iki cihazda da projeyi Code’da açıp bir yanıt al ve Switcher’da profili doğrula. **Code → Ortak sohbet arşivi** ekranını aç.
+
+- **Dışa aktar** ile bir projeden istediğin sohbetleri seç, en az 12 karakterli bir parola belirle ve şifreli `.age` dosyasının konumunu seç. Claude açık kalabilir. Ortak sohbetler bir kez listelenir. Son kayıtlı yanıtları farklı olan sürümler ayrı görünür.
+- Aynı güvenilir yerel ağda doğrudan göndermek için alıcıda **Teslim al** bölümünde paylaşılacak hesap ve projeleri seçip kod oluştur. Bu kod cihaz adı ve seçilen hedefleri gösterir. On dakika içinde bir dosya gönderilebilir. QR kodunu veya ekran görüntüsünü başkalarıyla paylaşma.
+- Göndericide **PC’ye gönder** bölümünde QR kodu kamerayla tara, görsel seç veya kodu yapıştır. Kamera görüntüleri bu cihazda işlenir ve kaydedilmez. Nokta, kod oluşturulurken açık olan hesabı gösterir. Hedefi ve sohbetleri seç, şifreleyip gönder. Parolayı ayrı ilet.
+- Alıcıda **Gelen dosyayı kontrol et** düğmesini kullan. Dosya kullanıcı klasöründe `.multi-claude-switcher/inbox` altına kaydedilir. İçe aktarmadan önce alıcıda Claude Desktop ve Code’u kapat.
+
+Bu aktarım her seferinde senin seçiminle başlar. Hesap oturumları, proje dosyaları, bekleyen mesajlar ve henüz tamamlanmamış yanıtlar pakete girmez. Kayıtlı mesajlar hassas veri ve araç çıktıları içerebilir.
+
 ## Gizlilik ve gönderim
 
 Eşitleme açıkken sohbetler, araç çıktıları ve bekleyen mesajlar diğer doğrulanmış profillere aktarılabilir. Hesap geçişinde Claude doğrulanmış bir kesinti için devam isteği ve sıradaki mesajları gönderebilir. Bu işlem hedef hesabın kullanım hakkını tüketebilir. Mac’te bu işlev için Erişilebilirlik izni gerekir. Gönderimden emin değilsen hedef sohbeti kontrol et. Gizli projeler için eşitlemeyi kapalı tut.
