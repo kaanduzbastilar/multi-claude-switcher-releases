@@ -4,7 +4,7 @@
 
 Keep Claude Desktop accounts in separate profiles on Windows and macOS. Sync local Code conversations between the profiles you choose.
 
-**Availability** · The first public build is in preparation. To get notified, select **Watch → Custom → Releases** on GitHub.
+**[Download the latest release](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 installer · 0.16.0](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.16.0/Multi-Claude-Switcher_0.16.0_windows_setup.exe) · [Universal macOS ZIP · 0.16.0](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.16.0/Multi-Claude-Switcher_0.16.0_macos.zip)
 
 <img src="assets/profiles.png" width="396" alt="App preview using sample accounts" />
 
@@ -16,6 +16,14 @@ Install [Claude Desktop](https://claude.com/download) and sign in first.
 |---|---|
 | Windows x64 | Run the `_windows_setup.exe` installer. WebView2 is required. |
 | macOS · Apple Silicon and Intel | Extract `_macos.zip` and move the app to Applications. |
+
+The Windows installer is unsigned. The Mac app is ad hoc signed and has no Apple notarization.
+
+## Updates
+
+From 0.16.0 on, updates require no GitHub account. Windows checks at startup and every six hours and installs verified updates automatically. macOS checks on the same schedule and notifies you. Choose **Settings → Check for updates** to install an available update on either system. The Mac app needs a writable parent folder.
+
+Coming from a private build? On Windows the old button needs GitHub CLI signed in with access to the private repository. Otherwise run the installer once over the old version. On Mac, quit Switcher and replace the old app once.
 
 ## Profiles and Code sync
 

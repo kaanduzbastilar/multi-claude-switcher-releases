@@ -4,7 +4,7 @@
 
 Windows ve macOS’ta Claude Desktop hesaplarını ayrı profillerde yönet. İzin verdiğin profiller arasında yerel Code sohbetlerini eşitle.
 
-**Dağıtım** · İlk genel sürüm hazırlık aşamasında. İndirmeler açıldığında bildirim almak için **Watch → Custom → Releases** seçeneğini işaretle.
+**[Son sürümü indir](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 kurucu · 0.16.0](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.16.0/Multi-Claude-Switcher_0.16.0_windows_setup.exe) · [macOS Intel ve Apple Silicon · 0.16.0](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.16.0/Multi-Claude-Switcher_0.16.0_macos.zip)
 
 <img src="assets/profiles.png" width="396" alt="Örnek hesaplarla uygulama ekranı" />
 
@@ -16,6 +16,14 @@ Windows ve macOS’ta Claude Desktop hesaplarını ayrı profillerde yönet. İz
 |---|---|
 | Windows x64 | `_windows_setup.exe` kurulum dosyasını çalıştır. WebView2 gerekir. |
 | macOS · Apple Silicon ve Intel | `_macos.zip` dosyasını aç ve uygulamayı Uygulamalar klasörüne taşı. |
+
+Windows kurucusu imzasızdır. Mac uygulaması ad hoc imzalıdır ve Apple noter onayı yoktur.
+
+## Güncellemeler
+
+0.16.0’dan itibaren GitHub hesabı gerekmez. Windows açılışta ve altı saatte bir yeni sürüm arar, doğruladıktan sonra otomatik yükler. Mac aynı aralıklarla denetler ve bildirim gösterir. Her iki sistemde de yeni sürümü hemen yüklemek için **Ayarlar → Güncellemeleri denetle** seçeneğini kullan. Mac’te uygulamanın bulunduğu klasöre yazma izni gerekir.
+
+Eski özel Windows sürümünde güncelleme düğmesi için GitHub CLI üzerinden özel depoya erişim gerekir. Erişimin yoksa ilk geçişte kurucuyu mevcut sürümün üzerine çalıştır. Mac’te ilk geçiş için Switcher’dan çıkıp eski uygulamanın yerine yenisini koy.
 
 ## Hesaplar ve Code eşitlemesi
 
