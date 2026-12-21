@@ -4,7 +4,7 @@
 
 Windows ve macOS’ta Claude Desktop hesaplarını ayrı profillerde yönet. İzin verdiğin profiller arasında yerel Code sohbetlerini eşitle.
 
-**[Son sürümü indir](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 kurucu · 0.17.2](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.17.2/Multi-Claude-Switcher_0.17.2_windows_setup.exe) · [macOS Intel ve Apple Silicon · 0.17.2](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.17.2/Multi-Claude-Switcher_0.17.2_macos.zip)
+**[Son sürümü indir](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 kurucu · 0.17.3](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.17.3/Multi-Claude-Switcher_0.17.3_windows_setup.exe) · [macOS Intel ve Apple Silicon · 0.17.3](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.17.3/Multi-Claude-Switcher_0.17.3_macos.zip)
 
 <img src="assets/profiles.png" width="396" alt="Örnek hesaplarla uygulama ekranı" />
 
@@ -31,18 +31,22 @@ Eski özel Windows sürümünde güncelleme düğmesi için GitHub CLI üzerinde
 2. **Başka hesap ekle** ile giriş yap. Hesap geçişi öncesi çalışmanı kaydet. Switcher, Claude’u kapatıp seçtiğin profille açar.
 3. Yalnızca aynı proje verilerini paylaşmaya yetkili hesapları doğrula ve istersen **Otomatik eşitleme** seçeneğini aç. Eşitleme aynı bilgisayardaki yerel Code geçmişini kapsar. Chat ve Cowork kapsam dışıdır.
 
-## Güvenilir cihazlar ve otomatik eşitleme · 0.17.2
+## Güvenilir cihazlar ve otomatik eşitleme · 0.17.3
 
-Her iki bilgisayarda da 0.17.2 veya üzeri gerekir. Aynı güvenilir yerel ağa bağlan. Her cihazda **Code → Ortak sohbet arşivi → Cihazlar ve eşitleme** bölümüne gir. Aynı ağdaki IPv4 adresini seçip **Yakındaki cihazları etkinleştir → Cihaz eşleştir** düğmelerine bas.
+Her iki bilgisayarda da 0.17.3 veya üzeri gerekir. Aynı güvenilir yerel ağa bağlan. Her cihazda **Code → Ortak sohbet arşivi → Cihazlar ve eşitleme** bölümüne gir. Aynı ağdaki IPv4 adresini seçip **Yakındaki cihazları etkinleştir → Cihaz eşleştir** düğmelerine bas.
 
 ### Boş hesapla ilk aktarım
 
-Yeni bilgisayarda Claude Desktop’a giriş yap. Code sohbeti başlatman veya mesaj göndermen gerekmez. Her iki bilgisayarda da 0.17.2 kullan. Cihaz eşleştirirken onay vermeden önce aktarım modunu seç.
+Yeni bilgisayarda Claude Desktop’a giriş yap. Code sohbeti başlatman veya mesaj göndermen gerekmez. Her iki bilgisayarda da 0.17.3 kullan. Cihaz eşleştirirken onay vermeden önce aktarım modunu seç.
 
 1. Eski bilgisayarda **Bu bilgisayardan gönder** seçeneğini aç. Proje adına tıkla ve istediğin sohbetleri seç. Yeni eşleştirmelerde liste boş başlar. Seçilen sohbetlerin sonraki kayıtlı yanıtları da otomatik gider. Tüm projeyi paylaşmak için **Sonradan açılacaklar dahil tüm sohbetler** kutusunu ayrıca işaretle.
-2. Yeni bilgisayarda **Bu bilgisayara al** seçeneğini aç ve hedef hesabı seç. Varsayılan konum kullanıcı klasöründeki **Switcher Projects** klasörüdür. İstersen **Ana klasör seç…** ile başka bir konum belirle. Proje klasörlerinin oluşturulmasına izin ver.
+2. Yeni bilgisayarda **Bu bilgisayara al** önerisini ve ilk aktarım hesabını kontrol et. Varsayılan konum kullanıcı klasöründeki **Switcher Projects** klasörüdür. İstersen **Ana klasör seç…** ile başka bir konum belirle. Proje klasörlerinin oluşturulmasına izin ver.
 3. Cihaz kimliklerini karşılaştırıp eşleştirmeyi onayla. İlk indirme otomatik başlar. Kaynak bilgisayarı ve iki Switcher’ı açık tut. Alıcıda Claude Desktop ve Code açıksa şifreli paketler bekler. İçe aktarmak için alıcıda Claude’u tamamen kapat. İşlemden sonra Claude’u aç.
 4. Daha önce eşleştirdiysen **Güvenilir cihazlar → Proje aktarımını ayarla** yolunu kullan. Kaynakta paylaşımı kaydet. Alıcıda paylaşılan proje listesinden birini seçerek **Tek proje için mevcut klasörü kullan…** seçeneğiyle doğrudan yerel klasöre bağlayabilirsin. **Aktarım ayarlarını kaydet** düğmesine bas.
+
+**Hangi hesap güncellenir?** Switcher kaydedilmiş hedefi korur. Yeni aktarımda açık olan tek doğrulanmış hesabı önerir. Claude kapalıysa son kullanılan hesap önerilir. Birden fazla olası hedef varsa hesabı kendin seç. Eşleştirme tek başına sohbet göndermez.
+
+**Diğer hesaplar** için alıcı bilgisayardaki yerel otomatik eşitlemeyi aç. Claude Desktop ve Code tamamen kapalıyken Switcher ilk hesaba gelen sohbetleri yerel eşitlemeye dahil diğer doğrulanmış hesaplara da aktarır. Alıcıda Switcher açık kalsın. Hesap listesinde son yanıtların eşleştiğini gördüğünde Claude’u yeniden aç. Bilgisayarlar arası seçim hangi sohbetlerin ağdan geçtiğini belirler. Yerel eşitleme doğrulanmış profillerin Code geçmişini kapsar.
 
 **Sonradan sohbet eklemek için** aynı ekranda yeni kutuları işaretle ve **Aktarım ayarlarını kaydet** düğmesine bas. Eski sürümde tüm proje paylaşılmışsa önce **Seçimi temizle** ile başlayıp paylaşmak istediğin sohbetleri seç. **Proje aktarımını durdur** gelecekteki paylaşımları kapatır. Daha önce indirilmiş paketler ve sohbetler alıcıda kalır. Elle gönderim ve çift yönlü proje eşitlemesi ayrı çalışır.
 
