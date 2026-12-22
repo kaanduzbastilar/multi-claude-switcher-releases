@@ -4,7 +4,7 @@
 
 Windows ve macOS’ta Claude Desktop hesaplarını ayrı profillerde yönet. İzin verdiğin profiller arasında yerel Code sohbetlerini eşitle.
 
-**[Son sürümü indir](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 kurucu · 0.18.1](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.18.1/Multi-Claude-Switcher_0.18.1_windows_setup.exe) · [macOS Intel ve Apple Silicon · 0.18.1](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.18.1/Multi-Claude-Switcher_0.18.1_macos.zip)
+**[Son sürümü indir](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 kurucu · 0.18.2](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.18.2/Multi-Claude-Switcher_0.18.2_windows_setup.exe) · [macOS Intel ve Apple Silicon · 0.18.2](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.18.2/Multi-Claude-Switcher_0.18.2_macos.zip)
 
 <img src="assets/profiles.png" width="396" alt="Örnek hesaplarla uygulama ekranı" />
 
@@ -29,6 +29,8 @@ Uygulama ilk açılışta Microsoft Edge WebView2 Runtime’ı denetler. Kullan�
 
 Claude Desktop için ayrı kurulum seçeneği WinGet kullanır. macOS sürümünde WebView2 gerekmez.
 
+Windows’ta panel 90 saniye gizli kalırsa Switcher, WebView2’den bellek kullanımını azaltmasını ister. Paneli yeniden açtığında aynı pencere normal moda döner. Bellek tasarrufu sisteme göre değişir.
+
 ## Proje adları ve son aktarım
 
 Yeni projeler okunabilir adlarla gelir. Örneğin iki ayrı Ventra projesi için ikinci klasör `Ventra (2)` olur. **Güvenilir cihazlar → Yerel proje adları** bölümünde otomatik alınan projelerin görünen adını değiştirebilirsin. Eski Claude klasörleri ve sohbet bağlantıları yerinde kalır. Tek projeyi mevcut bir klasöre almak için eşleştirme ayarlarında o klasörü seç. Aktarım proje dosyalarını kopyalamaz.
@@ -47,13 +49,19 @@ Eski özel Windows sürümünde güncelleme düğmesi için GitHub CLI üzerinde
 2. **Başka hesap ekle** ile giriş yap. Hesap geçişi öncesi çalışmanı kaydet. Switcher, Claude’u kapatıp seçtiğin profille açar.
 3. Yalnızca aynı proje verilerini paylaşmaya yetkili hesapları doğrula ve istersen **Otomatik eşitleme** seçeneğini aç. Eşitleme aynı bilgisayardaki yerel Code geçmişini kapsar. Chat ve Cowork kapsam dışıdır.
 
-## Güvenilir cihazlar ve otomatik eşitleme · 0.18.0
+## Güvenilir cihazlar ve otomatik eşitleme
 
 Her iki bilgisayarda da 0.18.0 veya üzeri gerekir. Aynı güvenilir yerel ağa bağlan. Her cihazda **Code → Ortak sohbet arşivi → Cihazlar ve eşitleme** bölümüne gir. Aynı ağdaki IPv4 adresini seçip **Yakındaki cihazları etkinleştir → Cihaz eşleştir** düğmelerine bas.
 
+### Mac’ten Windows’a Code sohbeti aktarma
+
+İki cihazda da 0.18.2 veya üzerini kullan. Mac’te **Bu bilgisayardan gönder**, Windows’ta **Bu bilgisayara al** seçeneğini kullan. Windows’ta Claude Desktop ve Code kapalıyken içe aktarım tamamlanır. Proje dosyalarını ayrıca taşı.
+
+Aynı eşleştirilmiş cihazdan aynı hesaba ve projeye daha eski bir yanıt gelirse Switcher önceki içe aktarımla karşılaştırır. Kayıtlı konuşmanın başıyla tam eşleşen eski geçmişi yeniden eklemez. Ayrı dalları ve mevcut kopyaları silmez. Tek seferlik arşiv aktarımları ayrı kopyalar oluşturabilir.
+
 ### Boş hesapla ilk aktarım
 
-Yeni bilgisayarda Claude Desktop’a giriş yap. Code sohbeti başlatman veya mesaj göndermen gerekmez. Her iki bilgisayarda da 0.18.0 kullan. Cihaz eşleştirirken onay vermeden önce aktarım modunu seç.
+Yeni bilgisayarda Claude Desktop’a giriş yap. Code sohbeti başlatman veya mesaj göndermen gerekmez. Cihaz eşleştirirken onay vermeden önce aktarım modunu seç.
 
 1. Eski bilgisayarda **Bu bilgisayardan gönder** seçeneğini aç. Proje adına tıkla ve istediğin sohbetleri seç. Yeni eşleştirmelerde liste boş başlar. Seçilen sohbetlerin sonraki kayıtlı yanıtları da otomatik gider. Tüm projeyi paylaşmak için **Sonradan açılacaklar dahil tüm sohbetler** kutusunu ayrıca işaretle.
 2. Yeni bilgisayarda **Bu bilgisayara al** önerisini ve ilk aktarım hesabını kontrol et. Varsayılan konum kullanıcı klasöründeki **Switcher Projects** klasörüdür. İstersen **Ana klasör seç…** ile başka bir konum belirle. Proje klasörlerinin oluşturulmasına izin ver.
@@ -66,7 +74,7 @@ Yeni bilgisayarda Claude Desktop’a giriş yap. Code sohbeti başlatman veya me
 
 **Sonradan sohbet eklemek için** aynı ekranda yeni kutuları işaretle ve **Aktarım ayarlarını kaydet** düğmesine bas. Eski sürümde tüm proje paylaşılmışsa önce **Seçimi temizle** ile başlayıp paylaşmak istediğin sohbetleri seç. **Proje aktarımını durdur** gelecekteki paylaşımları kapatır. Daha önce indirilmiş paketler ve sohbetler alıcıda kalır. Elle gönderim ve çift yönlü proje eşitlemesi ayrı çalışır.
 
-Bu mod seçilen sohbetlerdeki kayıtlı ve yeni yanıtları kaynaktan alıcıya taşır. Kaynak kod dosyalarını taşımaz. Her yeni klasörün sonundaki kısa kimlik aynı adlı projeleri ayırır. **Yalnızca eşleştir** veri paylaşımını başlatmaz. Hesap veya kuruluş belirlenemiyorsa Claude’u doğru hesapla yeniden aç. Tek seferlik dosya aktarımında **İçe aktar → Yerel klasör seç…** seçeneği de boş hesapla çalışır.
+Bu mod seçilen sohbetlerdeki kayıtlı ve yeni yanıtları kaynaktan alıcıya taşır. Kaynak kod dosyalarını taşımaz. Aynı adlı yeni projelerin klasörlerine (2), (3) gibi numaralar eklenir. **Yalnızca eşleştir** veri paylaşımını başlatmaz. Hesap veya kuruluş belirlenemiyorsa Claude’u doğru hesapla yeniden aç. Tek seferlik dosya aktarımında **İçe aktar → Yerel klasör seç…** seçeneği de boş hesapla çalışır.
 
 ### Eşleştirme ve tek proje için çift yönlü eşitleme
 

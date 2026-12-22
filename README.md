@@ -4,7 +4,7 @@
 
 Keep Claude Desktop accounts in separate profiles on Windows and macOS. Sync local Code conversations between the profiles you choose.
 
-**[Download the latest release](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 installer · 0.18.1](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.18.1/Multi-Claude-Switcher_0.18.1_windows_setup.exe) · [Universal macOS ZIP · 0.18.1](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.18.1/Multi-Claude-Switcher_0.18.1_macos.zip)
+**[Download the latest release](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 installer · 0.18.2](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.18.2/Multi-Claude-Switcher_0.18.2_windows_setup.exe) · [Universal macOS ZIP · 0.18.2](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.18.2/Multi-Claude-Switcher_0.18.2_macos.zip)
 
 <img src="assets/profiles.png" width="396" alt="App preview using sample accounts" />
 
@@ -29,6 +29,8 @@ For an offline PC, get the [Microsoft x64 standalone installer](https://go.micro
 
 Only the separate Claude Desktop setup uses WinGet. The macOS app does not use WebView2.
 
+On Windows, after the panel has been hidden for 90 seconds, Switcher asks WebView2 to use less memory. Reopening the panel restores the same window to normal mode. Savings vary by system.
+
 ## Project names and last import
 
 New imports use readable folder names. A second Ventra project gets its own folder, `Ventra (2)`. Use **Trusted devices → Local project names** to change the display name for an automatic import. Existing Claude paths and chat links stay intact. For a single project, select an existing destination folder during setup. Transfers do not copy source files.
@@ -47,13 +49,19 @@ Coming from a private build? On Windows the old button needs GitHub CLI signed i
 2. Select **Add another account** to sign in. Save your work before switching. Switcher closes Claude and reopens it with the chosen profile.
 3. Verify profiles and enable **Auto Sync** only if these accounts may share project data. Sync covers local Code history on the same computer. Chat and Cowork are outside its scope.
 
-## Trusted devices and automatic sync · 0.18.0
+## Trusted devices and automatic sync
 
 Install 0.18.0 or later on both computers. Join the same trusted local network. Open **Code → Shared Conversation Library → Devices & sync** on both. Choose the IPv4 address on that network, select **Enable nearby devices** and then **Pair device**.
 
+### Transfer Code chats from Mac to Windows
+
+Use 0.18.2 or later on both computers. Choose **Share projects from this computer** on the Mac and **Receive on this computer** on Windows. Quit Claude Desktop and Code on Windows for the import to finish. Move project files separately.
+
+When the same paired device sends an older reply to the same account and project, Switcher compares it with the previous import. It skips an exact earlier portion of the saved conversation. Separate branches and existing copies are kept. One-time archive imports can create separate copies.
+
 ### First transfer to an empty account
 
-Sign in to Claude Desktop on the new computer. No Code chat or message is required. Install 0.18.0 on both computers. Choose a transfer mode before confirming the pairing.
+Sign in to Claude Desktop on the new computer. No Code chat or message is required. Choose a transfer mode before confirming the pairing.
 
 1. On the old computer, choose **Share projects from this computer**. Open a project and select individual chats. New pairings start with no chats selected. Future saved replies in selected chats sync automatically. To include every chat in the project, enable **All chats, including future chats**.
 2. On the new computer, review **Receive on this computer** and the suggested account for the first import. Use **Switcher Projects** in your home folder or **Choose parent folder…**. Allow folder creation.
@@ -66,7 +74,7 @@ Sign in to Claude Desktop on the new computer. No Code chat or message is requir
 
 **To add chats later**, check more conversations on the same screen and select **Apply transfer mode**. Existing whole-project shares stay active after upgrading. Use **Clear selection** before choosing individual chats to replace them. **Stop project transfer** stops future transfers. Previously downloaded files and chats remain on the receiving computer. Manual sends and two-way project sync work separately.
 
-This mode sends existing and future saved replies in selected chats from the source to the receiver. Project files stay on the original computer. Generated folder names include a short ID to separate projects with matching names. **Pair only** keeps sharing off. If the account or organization cannot be identified, reopen Claude with the correct account. For file imports into an empty account, use **Import file → Choose local folder…**.
+This mode sends existing and future saved replies in selected chats from the source to the receiver. Project files stay on the original computer. New folders for projects with matching names use numbers such as (2) and (3). **Pair only** keeps sharing off. If the account or organization cannot be identified, reopen Claude with the correct account. For file imports into an empty account, use **Import file → Choose local folder…**.
 
 ### Pairing and two-way sync for a single project
 
