@@ -4,7 +4,7 @@
 
 Keep Claude Desktop accounts in separate profiles on Windows and macOS. Sync local Code conversations between the profiles you choose.
 
-**[Download the latest release](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 installer · 0.18.0](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.18.0/Multi-Claude-Switcher_0.18.0_windows_setup.exe) · [Universal macOS ZIP · 0.18.0](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.18.0/Multi-Claude-Switcher_0.18.0_macos.zip)
+**[Download the latest release](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 installer · 0.18.1](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.18.1/Multi-Claude-Switcher_0.18.1_windows_setup.exe) · [Universal macOS ZIP · 0.18.1](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.18.1/Multi-Claude-Switcher_0.18.1_macos.zip)
 
 <img src="assets/profiles.png" width="396" alt="App preview using sample accounts" />
 
@@ -20,6 +20,14 @@ Install [Claude Desktop](https://claude.com/download) and sign in first.
 The Windows installer is unsigned. The Mac app is ad hoc signed and has no Apple notarization.
 
 On Windows, use the Start menu or desktop shortcut to open the panel, including when Switcher is already running.
+
+### WebView2 on Windows
+
+At launch the app skips setup if Microsoft Edge WebView2 Runtime is available. If missing, it asks for permission, downloads Microsoft’s small bootstrapper, verifies the digital signature and runs it silently. Startup continues after the runtime is detected. No WinGet dependency for WebView2.
+
+For an offline PC, get the [Microsoft x64 standalone installer](https://go.microsoft.com/fwlink/?linkid=2124701) on another computer, transfer and run it, then reopen the app.
+
+Only the separate Claude Desktop setup uses WinGet. The macOS app does not use WebView2.
 
 ## Project names and last import
 

@@ -4,7 +4,7 @@
 
 Windows ve macOS’ta Claude Desktop hesaplarını ayrı profillerde yönet. İzin verdiğin profiller arasında yerel Code sohbetlerini eşitle.
 
-**[Son sürümü indir](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 kurucu · 0.18.0](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.18.0/Multi-Claude-Switcher_0.18.0_windows_setup.exe) · [macOS Intel ve Apple Silicon · 0.18.0](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.18.0/Multi-Claude-Switcher_0.18.0_macos.zip)
+**[Son sürümü indir](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 kurucu · 0.18.1](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.18.1/Multi-Claude-Switcher_0.18.1_windows_setup.exe) · [macOS Intel ve Apple Silicon · 0.18.1](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.18.1/Multi-Claude-Switcher_0.18.1_macos.zip)
 
 <img src="assets/profiles.png" width="396" alt="Örnek hesaplarla uygulama ekranı" />
 
@@ -20,6 +20,14 @@ Windows ve macOS’ta Claude Desktop hesaplarını ayrı profillerde yönet. İz
 Windows kurucusu imzasızdır. Mac uygulaması ad hoc imzalıdır ve Apple noter onayı yoktur.
 
 Windows’ta Başlat menüsünden veya masaüstünden **Multi-Claude Switcher** kısayolunu aç. Uygulama çalışıyorsa aynı panel açılır.
+
+### Windows’ta WebView2
+
+Uygulama ilk açılışta Microsoft Edge WebView2 Runtime’ı denetler. Kullanılabilir bir sürüm varsa kurulum ve indirme adımlarını atlar. Eksikse onayını ister, Microsoft’un küçük kurucusunu indirip dijital imzasını doğrular. Kurulum bitince kendiliğinden açılır. WebView2 için WinGet gerekmez.
+
+İnternet bağlantısı olmayan bir PC için [Microsoft’un tam x64 kurucusunu](https://go.microsoft.com/fwlink/?linkid=2124701) başka bir bilgisayarda indir, taşı ve çalıştır. Sonra uygulamayı yeniden aç.
+
+Claude Desktop için ayrı kurulum seçeneği WinGet kullanır. macOS sürümünde WebView2 gerekmez.
 
 ## Proje adları ve son aktarım
 
