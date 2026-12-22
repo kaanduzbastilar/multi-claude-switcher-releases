@@ -4,7 +4,7 @@
 
 Keep Claude Desktop accounts in separate profiles on Windows and macOS. Sync local Code conversations between the profiles you choose.
 
-**[Download the latest release](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 installer · 0.18.2](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.18.2/Multi-Claude-Switcher_0.18.2_windows_setup.exe) · [Universal macOS ZIP · 0.18.2](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.18.2/Multi-Claude-Switcher_0.18.2_macos.zip)
+**[Download the latest release](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 installer · 0.19.0](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.0/Multi-Claude-Switcher_0.19.0_windows_setup.exe) · [Universal macOS ZIP · 0.19.0](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.0/Multi-Claude-Switcher_0.19.0_macos.zip)
 
 <img src="assets/profiles.png" width="396" alt="App preview using sample accounts" />
 
@@ -51,11 +51,11 @@ Coming from a private build? On Windows the old button needs GitHub CLI signed i
 
 ## Trusted devices and automatic sync
 
-Install 0.18.0 or later on both computers. Join the same trusted local network. Open **Code → Shared Conversation Library → Devices & sync** on both. Choose the IPv4 address on that network, select **Enable nearby devices** and then **Pair device**.
+For the checks below, install 0.19.0 or later on both computers. Join the same trusted local network. Open **Code → Shared Conversation Library → Devices & sync** on both. Choose the IPv4 address on that network, select **Enable nearby devices** and then **Pair device**.
 
 ### Transfer Code chats from Mac to Windows
 
-Use 0.18.2 or later on both computers. Choose **Share projects from this computer** on the Mac and **Receive on this computer** on Windows. Quit Claude Desktop and Code on Windows for the import to finish. Move project files separately.
+Use 0.19.0 or later on both computers. Choose **Share projects from this computer** on the Mac and **Receive on this computer** on Windows. Quit Claude Desktop and Code on Windows for the import to finish. Move project files separately.
 
 When the same paired device sends an older reply to the same account and project, Switcher compares it with the previous import. It skips an exact earlier portion of the saved conversation. Separate branches and existing copies are kept. One-time archive imports can create separate copies.
 
@@ -82,7 +82,16 @@ This mode sends existing and future saved replies in selected chats from the sou
 2. To **pair by phone**, scan the first computer’s QR with the phone camera. On the local page, select **Take QR photo** and photograph the second computer’s QR. Select **Send pairing request** on the first computer. The phone sends the QR photo to the first computer for processing. Neither computer needs a camera.
 3. Compare the displayed IDs before selecting **Trust this device** on the receiver. Trusted computers and their online status are listed here. Pairing persists across restarts.
 4. On each computer, select the local account and project you want to share with this device. For two-way sync, choose one project per computer. Enable **Sync every chat in this project both ways** on both sides and select **Save sharing**. Existing saved chats are included. For manual delivery only, leave auto sync off and use **Send selected chats**.
-5. While Switcher is running, it checks for saved replies about once a minute. While Claude is open on the receiver, one encrypted batch waits for Claude Desktop and Code to close before import. Both computers must be reachable for further deliveries. New replies may appear as separate versions. Deletions, pending messages, sign-ins and project files do not sync.
+5. While Switcher is running, it checks for saved replies about once a minute. While Claude is open on the receiver, one encrypted batch waits for Claude Desktop and Code to close before import. Both computers must be reachable for further deliveries. Deletions, pending messages, sign-ins and project files do not sync.
+
+#### Compare histories and review local copies · 0.19.0
+
+Update both devices. In **Code → Shared Conversation Library → Devices & sync**, enable two-way sharing on each end for the corresponding local project. This shares all current and future chats in the project. Use one-way sharing for selected chats only. Pairing alone leaves sharing off.
+
+Switcher retries when connectivity returns. A chat started on Mac and continued on Windows advances the original on its return if the saved message chain matches. Independent continuations are preserved separately. Quit Claude Desktop and Code on the receiving device for import.
+
+- **Compare messages** takes a snapshot of saved user and assistant messages. Two-way sharing shows the count missing from each device. One-way receiving shows only the count missing here. Comparison uses message fingerprints and excludes archived chats. Tool interactions can make the count differ from visible chat bubbles. Check the comparison time and run again for a fresh snapshot.
+- **Review local duplicates → Scan this computer** checks each account and project separately. Review which copy will be kept and which identical or earlier history will be archived. Quit Claude and confirm one copy at a time. The transcript stays on disk. Switcher backs up the old session record under `.multi-claude-switcher/pc-transfer/archived-copy-*` in your home directory. Queued input and divergent histories prevent archiving.
 
 **Network and privacy** · Off by default. Only enable on trusted networks. Discovery uses UDP 41717 and device connections use TCP 41718. Your device name and ID appear during pairing. The phone page uses temporary local HTTP. Keep QR codes private. Devices verify each other’s keys over TLS. Automatic archives are encrypted to the recipient’s age key. Keep `.multi-claude-switcher/devices` private because it holds device settings and private keys. Uncheck and save to pause sync. **Forget device** removes the pairing and pending automatic batch. It leaves imported chats in place. If your local address changes, turn nearby devices off and back on with the new address. Use encrypted file transfer if guest Wi-Fi or firewall rules prevent communication.
 

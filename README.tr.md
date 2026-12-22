@@ -4,7 +4,7 @@
 
 Windows ve macOS’ta Claude Desktop hesaplarını ayrı profillerde yönet. İzin verdiğin profiller arasında yerel Code sohbetlerini eşitle.
 
-**[Son sürümü indir](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 kurucu · 0.18.2](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.18.2/Multi-Claude-Switcher_0.18.2_windows_setup.exe) · [macOS Intel ve Apple Silicon · 0.18.2](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.18.2/Multi-Claude-Switcher_0.18.2_macos.zip)
+**[Son sürümü indir](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 kurucu · 0.19.0](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.0/Multi-Claude-Switcher_0.19.0_windows_setup.exe) · [macOS Intel ve Apple Silicon · 0.19.0](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.0/Multi-Claude-Switcher_0.19.0_macos.zip)
 
 <img src="assets/profiles.png" width="396" alt="Örnek hesaplarla uygulama ekranı" />
 
@@ -51,11 +51,11 @@ Eski özel Windows sürümünde güncelleme düğmesi için GitHub CLI üzerinde
 
 ## Güvenilir cihazlar ve otomatik eşitleme
 
-Her iki bilgisayarda da 0.18.0 veya üzeri gerekir. Aynı güvenilir yerel ağa bağlan. Her cihazda **Code → Ortak sohbet arşivi → Cihazlar ve eşitleme** bölümüne gir. Aynı ağdaki IPv4 adresini seçip **Yakındaki cihazları etkinleştir → Cihaz eşleştir** düğmelerine bas.
+Aşağıdaki karşılaştırma özellikleri için iki bilgisayarda da 0.19.0 veya üzerini kullan. Aynı güvenilir yerel ağa bağlan. Her cihazda **Code → Ortak sohbet arşivi → Cihazlar ve eşitleme** bölümüne gir. Aynı ağdaki IPv4 adresini seçip **Yakındaki cihazları etkinleştir → Cihaz eşleştir** düğmelerine bas.
 
 ### Mac’ten Windows’a Code sohbeti aktarma
 
-İki cihazda da 0.18.2 veya üzerini kullan. Mac’te **Bu bilgisayardan gönder**, Windows’ta **Bu bilgisayara al** seçeneğini kullan. Windows’ta Claude Desktop ve Code kapalıyken içe aktarım tamamlanır. Proje dosyalarını ayrıca taşı.
+İki cihazda da 0.19.0 veya üzerini kullan. Mac’te **Bu bilgisayardan gönder**, Windows’ta **Bu bilgisayara al** seçeneğini kullan. Windows’ta Claude Desktop ve Code kapalıyken içe aktarım tamamlanır. Proje dosyalarını ayrıca taşı.
 
 Aynı eşleştirilmiş cihazdan aynı hesaba ve projeye daha eski bir yanıt gelirse Switcher önceki içe aktarımla karşılaştırır. Kayıtlı konuşmanın başıyla tam eşleşen eski geçmişi yeniden eklemez. Ayrı dalları ve mevcut kopyaları silmez. Tek seferlik arşiv aktarımları ayrı kopyalar oluşturabilir.
 
@@ -82,7 +82,16 @@ Bu mod seçilen sohbetlerdeki kayıtlı ve yeni yanıtları kaynaktan alıcıya 
 2. **Telefonla eşleştirme** için ilk bilgisayarın QR kodunu telefonun kamerasıyla tara. Açılan yerel sayfada **İkinci QR’ı çek** düğmesiyle diğer ekranın QR kodunu fotoğrafla. İlk bilgisayarda **Eşleştirme isteği gönder** düğmesine bas. Telefonda yalnızca kodun fotoğrafı işlenmek üzere ilk bilgisayara gönderilir. Bilgisayarlarda kamera gerekmez.
 3. Cihaz kimliklerini karşılaştır. Eşleşiyorsa alıcıda **Bu cihaza güven** düğmesine bas. Güvenilir cihazlar ve bağlantı durumu bu ekranda görünür. Tekrar kod girmen gerekmez.
 4. Her iki tarafta da bu cihaza açmak istediğin yerel hesap ve projeyi seç. Çift yönlü modda her bilgisayarda bir proje seçilir. **Bu projedeki tüm sohbetleri çift yönlü eşitle** kutusunu iki tarafta da işaretleyip **Paylaşımı kaydet** düğmesine bas. Daha önce kaydedilmiş sohbetler de aktarılır. Tek seferlik gönderim için otomatik eşitlemeyi kapalı tut ve **Seçili sohbetleri gönder** düğmesini kullan.
-5. Switcher açıkken yaklaşık dakikada bir yeni kayıtlı yanıtlar kontrol edilir. Alıcıda Claude açıksa gelen ilk şifreli paket bekler. Claude Desktop ve Code kapanınca içe aktarılır. Sonraki paketler için iki cihaz da erişilebilir olmalı. Yeni yanıtlar ayrı sürümler olarak görünebilir. Silme işlemleri, bekleyen mesajlar, oturumlar ve proje dosyaları eşitlenmez.
+5. Switcher açıkken yaklaşık dakikada bir yeni kayıtlı yanıtlar kontrol edilir. Alıcıda Claude açıksa gelen ilk şifreli paket bekler. Claude Desktop ve Code kapanınca içe aktarılır. Sonraki paketler için iki cihaz da erişilebilir olmalı. Silme işlemleri, bekleyen mesajlar, oturumlar ve proje dosyaları eşitlenmez.
+
+#### Geçmiş karşılaştırması ve yerel kopyalar · 0.19.0
+
+Her iki cihazı güncelle. **Code → Ortak sohbet arşivi → Cihazlar ve eşitleme** bölümünde çift yönlü paylaşımı iki uçta da aynı projenin yerel karşılığı için aç. Bu seçim projedeki mevcut ve gelecekteki tüm sohbetleri kapsar. Yalnızca seçili sohbetler için tek yönlü aktarımı kullan. Eşleştirme tek başına paylaşımı açmaz.
+
+Switcher bağlantı geri geldiğinde yeniden dener. Mac’te başlayıp Windows’ta devam ettiğin sohbet Mac’e döndüğünde kayıtlı mesaj zinciri eşleşiyorsa aynı konuşma ilerler. İki taraf bağımsız devam ettiyse iki geçmiş de korunur. İçe aktarma için alıcıda Claude Desktop ve Code’u kapat.
+
+- **Mesajları karşılaştır** düğmesi o andaki kayıtlı kullanıcı ve asistan mesajlarını karşılaştırır. Çift yönlü paylaşımda her cihazın eksik sayısını, tek yönlü aktarımda alıcıdaki eksik sayıyı gösterir. Karşılaştırma için mesaj metni yerine kimlik özetleri kullanılır. Arşivlenmiş sohbetler sayılmaz. Açık araç çağrıları ve Claude arayüzündeki baloncuk sayısı bu sayımla birebir örtüşmeyebilir. Son karşılaştırmanın saatini kontrol et ve gerekirse tekrar çalıştır.
+- **Yerel kopyaları incele → Bu bilgisayarı tara** ile her hesap ve proje kendi içinde taranır. Ortak geçmişin bir kopyası veya eksiksiz eski sürümü varsa korunacak ve arşivlenecek kayıtları incele. Claude’u kapat ve yalnızca istediğin kopyayı arşivle. Sohbet dosyası korunur. Önceki oturum kaydı kullanıcı klasöründeki `.multi-claude-switcher/pc-transfer/archived-copy-*` altına yedeklenir. Bekleyen girdi veya farklı bir devam varsa kayıt atlanır.
 
 **Gizlilik ve ağ** · Özellik varsayılan olarak kapalıdır. Yalnızca güvendiğin ağlarda aç. Bulma işlemi UDP 41717, cihaz bağlantısı TCP 41718 kullanır. Eşleştirme sırasında cihaz adı ve kimliği görünür. Telefon sayfası geçici bir yerel HTTP adresidir. QR kodlarını paylaşma. Cihazlar birbirlerinin anahtarlarını TLS üzerinden doğrular. Otomatik paketler alıcının age anahtarına şifrelenir. Yerel cihaz ayarlarını ve özel anahtarlarını içeren `.multi-claude-switcher/devices` klasörünü paylaşma. Eşitlemeyi durdurmak için kutuyu kaldırıp kaydet. **Cihazı unut** bağlantıyı ve bekleyen otomatik paketi kaldırır. Önceden içe aktarılmış sohbetler korunur. Ağ adresin değişirse cihazları kapatıp yeni adresle aç. Misafir ağı veya güvenlik duvarı bağlantıyı engelliyorsa şifreli dosya aktarımını kullan.
 
