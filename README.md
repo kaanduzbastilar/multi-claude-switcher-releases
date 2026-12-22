@@ -4,7 +4,9 @@
 
 Keep Claude Desktop accounts in separate profiles on Windows and macOS. Sync local Code conversations between the profiles you choose.
 
-**[Download the latest release](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 installer · 0.19.0](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.0/Multi-Claude-Switcher_0.19.0_windows_setup.exe) · [Universal macOS ZIP · 0.19.0](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.0/Multi-Claude-Switcher_0.19.0_macos.zip)
+**[Download the latest release](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 installer · 0.19.1](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.1/Multi-Claude-Switcher_0.19.1_windows_setup.exe) · [Universal macOS ZIP · 0.19.1](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.1/Multi-Claude-Switcher_0.19.1_macos.zip)
+
+**Account list** · Search by name from four accounts onward. Add account, Rescan and Settings stay in reach as you scroll.
 
 <img src="assets/profiles.png" width="396" alt="App preview using sample accounts" />
 
@@ -50,6 +52,17 @@ Coming from a private build? On Windows the old button needs GitHub CLI signed i
 3. Verify profiles and enable **Auto Sync** only if these accounts may share project data. Sync covers local Code history on the same computer. Chat and Cowork are outside its scope.
 
 ## Trusted devices and automatic sync
+
+### Sync across different networks
+
+1. Install 0.19.1 or later on both computers. Connect both to the same private VPN. With [Tailscale](https://tailscale.com/docs/concepts/tailscale-ip-addresses), select each computer’s own VPN address. Keep router ports closed to the internet.
+2. Go to **Code → Shared Conversation Library → Devices & sync**. Disable the previous network if active. Select the VPN address on each computer, then **Enable nearby devices → Pair device**.
+3. Choose **Pair by invitation → Copy invitation**. Share it privately and paste it on the other computer within ten minutes. Click **Review device**, match the device IDs, choose the chats, send the request and approve it on the receiver.
+4. Set up two-way sharing to work on the same chats from both computers. Close Claude and Code on the receiving computer to finish importing. Keep Switcher and the VPN running. Project files and sign-ins stay on their original devices.
+
+The private network must allow TCP 41718 between the devices. Invitations work without multicast discovery. Without a VPN, you can share an encrypted export privately.
+
+### On the same local network
 
 For the checks below, install 0.19.0 or later on both computers. Join the same trusted local network. Open **Code → Shared Conversation Library → Devices & sync** on both. Choose the IPv4 address on that network, select **Enable nearby devices** and then **Pair device**.
 

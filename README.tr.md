@@ -4,9 +4,11 @@
 
 Windows ve macOS’ta Claude Desktop hesaplarını ayrı profillerde yönet. İzin verdiğin profiller arasında yerel Code sohbetlerini eşitle.
 
-**[Son sürümü indir](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 kurucu · 0.19.0](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.0/Multi-Claude-Switcher_0.19.0_windows_setup.exe) · [macOS Intel ve Apple Silicon · 0.19.0](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.0/Multi-Claude-Switcher_0.19.0_macos.zip)
+**[Son sürümü indir](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 kurucu · 0.19.1](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.1/Multi-Claude-Switcher_0.19.1_windows_setup.exe) · [macOS Intel ve Apple Silicon · 0.19.1](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.1/Multi-Claude-Switcher_0.19.1_macos.zip)
 
-<img src="assets/profiles.png" width="396" alt="Örnek hesaplarla uygulama ekranı" />
+**Hesap havuzu** · Dört hesaptan itibaren adla ara. Listeyi kaydırırken Hesap ekle, Yeniden tara ve Ayarlar yerinde kalır.
+
+<img src="assets/profiles-tr.png" width="396" alt="Örnek hesaplarla uygulama ekranı" />
 
 ## Kurulum
 
@@ -50,6 +52,17 @@ Eski özel Windows sürümünde güncelleme düğmesi için GitHub CLI üzerinde
 3. Yalnızca aynı proje verilerini paylaşmaya yetkili hesapları doğrula ve istersen **Otomatik eşitleme** seçeneğini aç. Eşitleme aynı bilgisayardaki yerel Code geçmişini kapsar. Chat ve Cowork kapsam dışıdır.
 
 ## Güvenilir cihazlar ve otomatik eşitleme
+
+### Farklı internet bağlantılarında eşitleme
+
+1. İki cihazda da 0.19.1 veya üstünü kullan. Bilgisayarları aynı özel VPN ağına bağla. Örneğin [Tailscale](https://tailscale.com/docs/concepts/tailscale-ip-addresses) kullanıyorsan her bilgisayarda kendi VPN adresini seç. Modemde internete port açma.
+2. **Code → Ortak sohbet arşivi → Cihazlar ve eşitleme** bölümünde eski ağ etkinse önce devre dışı bırak. İki tarafta da VPN adresini seçip **Yakındaki cihazları etkinleştir → Cihaz eşleştir** adımlarını izle.
+3. **Davetle eşleştir → Daveti kopyala** ile daveti özel bir kanaldan diğer bilgisayara aktar. On dakika içinde yapıştırıp **Cihazı incele** düğmesine bas. Cihaz kimliklerini karşılaştır. Gönderilecek sohbetleri seç, isteği gönder ve alıcıdan onayla.
+4. İki tarafta da aynı sohbetler üzerinde çalışacaksan iki yönlü paylaşımı ayarla. İçe aktarma için alıcıda Claude ve Code’u kapat. VPN ve Switcher açık olmalı. Proje dosyaları ve oturum bilgileri aktarılmaz.
+
+Özel ağın cihazlar arası TCP 41718 bağlantısına izin vermesi gerekir. VPN’de otomatik keşif çalışmasa da davet kullanabilirsin. VPN yoksa şifreli dışa aktarma dosyasını özel olarak paylaş.
+
+### Aynı yerel ağda
 
 Aşağıdaki karşılaştırma özellikleri için iki bilgisayarda da 0.19.0 veya üzerini kullan. Aynı güvenilir yerel ağa bağlan. Her cihazda **Code → Ortak sohbet arşivi → Cihazlar ve eşitleme** bölümüne gir. Aynı ağdaki IPv4 adresini seçip **Yakındaki cihazları etkinleştir → Cihaz eşleştir** düğmelerine bas.
 
