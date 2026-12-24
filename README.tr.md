@@ -4,7 +4,7 @@
 
 Windows ve macOS’ta Claude Desktop hesaplarını ayrı profillerde yönet. İzin verdiğin profiller arasında yerel Code sohbetlerini eşitle.
 
-**[Son sürümü indir](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 kurucu · 0.19.6](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.6/Multi-Claude-Switcher_0.19.6_windows_setup.exe) · [macOS Intel ve Apple Silicon · 0.19.6](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.6/Multi-Claude-Switcher_0.19.6_macos.zip)
+**[Son sürümü indir](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 kurucu · 0.19.7](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.7/Multi-Claude-Switcher_0.19.7_windows_setup.exe) · [macOS Intel ve Apple Silicon · 0.19.7](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.7/Multi-Claude-Switcher_0.19.7_macos.zip)
 
 **Hesap havuzu** · Dört hesaptan itibaren adla ara. Listeyi kaydırırken Hesap ekle, Yeniden tara ve Ayarlar yerinde kalır.
 
@@ -46,6 +46,8 @@ Alıcıda son başarılı içe aktarma saati görünür. Cihazları eşleştirdi
 Eski özel Windows sürümünde güncelleme düğmesi için GitHub CLI üzerinden özel depoya erişim gerekir. Erişimin yoksa ilk geçişte kurucuyu mevcut sürümün üzerine çalıştır. Mac’te ilk geçiş için Switcher’dan çıkıp eski uygulamanın yerine yenisini koy.
 
 ## Hesaplar ve Code eşitlemesi
+
+**0.19.7** · **Code → Ortak sohbet arşivi → Code sohbetlerini karşılaştır** bölümünde proje veya sohbet ara. Bu bilgisayardaki her doğrulanmış hesabın kayıtlı ve eksik mesajlarını, son yanıt saatini ve kuyruk sayısını görebilirsin. Ekran etkinken 30 saniyede bir kontrol edilir. Otomatik eşitleme açıkken Claude ve Code’u tamamen kapatıp **Tüm profilleri eşitle** ile mesaj göndermeden eksikleri tamamlayabilirsin. Araç kayıtları ve saklanan dallar da sayılır. Soru işareti, sayının doğrulanamadığını gösterir.
 
 **0.19.6** · Otomatik eşitleme açıkken her geçişte ve Claude kapandığında bu bilgisayardaki doğrulanmış profiller kontrol edilir. En güncel yanıt üçüncü bir hesapta da olabilir. Güncellenen kopyalar tekrar kontrol edilirken kuyruktaki mesajlar yeniden gönderilmez.
 
