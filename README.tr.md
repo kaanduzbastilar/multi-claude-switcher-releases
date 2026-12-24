@@ -4,7 +4,7 @@
 
 Windows ve macOS’ta Claude Desktop hesaplarını ayrı profillerde yönet. İzin verdiğin profiller arasında yerel Code sohbetlerini eşitle.
 
-**[Son sürümü indir](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 kurucu · 0.19.1](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.1/Multi-Claude-Switcher_0.19.1_windows_setup.exe) · [macOS Intel ve Apple Silicon · 0.19.1](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.1/Multi-Claude-Switcher_0.19.1_macos.zip)
+**[Son sürümü indir](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 kurucu · 0.19.2](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.2/Multi-Claude-Switcher_0.19.2_windows_setup.exe) · [macOS Intel ve Apple Silicon · 0.19.2](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.2/Multi-Claude-Switcher_0.19.2_macos.zip)
 
 **Hesap havuzu** · Dört hesaptan itibaren adla ara. Listeyi kaydırırken Hesap ekle, Yeniden tara ve Ayarlar yerinde kalır.
 
@@ -46,6 +46,8 @@ Alıcıda son başarılı içe aktarma saati görünür. Cihazları eşleştirdi
 Eski özel Windows sürümünde güncelleme düğmesi için GitHub CLI üzerinden özel depoya erişim gerekir. Erişimin yoksa ilk geçişte kurucuyu mevcut sürümün üzerine çalıştır. Mac’te ilk geçiş için Switcher’dan çıkıp eski uygulamanın yerine yenisini koy.
 
 ## Hesaplar ve Code eşitlemesi
+
+**Bir hesap geride kalırsa** · İşin bittiğinde Claude ve Code’dan tamamen çık. Otomatik eşitleme açıkken Switcher’ı çalışır durumda bırak. Eşitleme bitince hesabı tekrar aç. 0.19.2, geçişte arka plan işlemlerini bekler ve kapanış sonrası başarısız eşitlemeleri yeniden dener. Windows kurulumunda oturum açıldığında başlatmayı seçebilirsin.
 
 1. Sistem tepsisinden veya menü çubuğundan Switcher’ı aç. **Ayarlar → Dil** ile Türkçeyi seç.
 2. **Başka hesap ekle** ile giriş yap. Hesap geçişi öncesi çalışmanı kaydet. Switcher, Claude’u kapatıp seçtiğin profille açar.

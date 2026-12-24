@@ -4,7 +4,7 @@
 
 Keep Claude Desktop accounts in separate profiles on Windows and macOS. Sync local Code conversations between the profiles you choose.
 
-**[Download the latest release](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 installer · 0.19.1](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.1/Multi-Claude-Switcher_0.19.1_windows_setup.exe) · [Universal macOS ZIP · 0.19.1](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.1/Multi-Claude-Switcher_0.19.1_macos.zip)
+**[Download the latest release](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 installer · 0.19.2](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.2/Multi-Claude-Switcher_0.19.2_windows_setup.exe) · [Universal macOS ZIP · 0.19.2](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.2/Multi-Claude-Switcher_0.19.2_macos.zip)
 
 **Account list** · Search by name from four accounts onward. Add account, Rescan and Settings stay in reach as you scroll.
 
@@ -46,6 +46,8 @@ From 0.16.0 on, updates require no GitHub account. Windows checks at startup and
 Coming from a private build? On Windows the old button needs GitHub CLI signed in with access to the private repository. Otherwise run the installer once over the old version. On Mac, quit Switcher and replace the old app once.
 
 ## Profiles and Code sync
+
+**If one account falls behind** · Finish your work, fully quit Claude and Code, and keep Switcher open with auto sync enabled. Wait for sync to finish before reopening. Version 0.19.2 waits for background workers during switches and retries failed sync after exit. Windows setup offers optional launch at sign-in.
 
 1. Open Switcher from the system tray or menu bar. Choose English or Turkish under **Settings → Language**.
 2. Select **Add another account** to sign in. Save your work before switching. Switcher closes Claude and reopens it with the chosen profile.
