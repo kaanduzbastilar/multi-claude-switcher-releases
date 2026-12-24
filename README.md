@@ -4,7 +4,7 @@
 
 Keep Claude Desktop accounts in separate profiles on Windows and macOS. Sync local Code conversations between the profiles you choose.
 
-**[Download the latest release](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 installer · 0.19.4](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.4/Multi-Claude-Switcher_0.19.4_windows_setup.exe) · [Universal macOS ZIP · 0.19.4](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.4/Multi-Claude-Switcher_0.19.4_macos.zip)
+**[Download the latest release](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 installer · 0.19.5](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.5/Multi-Claude-Switcher_0.19.5_windows_setup.exe) · [Universal macOS ZIP · 0.19.5](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.5/Multi-Claude-Switcher_0.19.5_macos.zip)
 
 **Account list** · Search by name from four accounts onward. Add account, Rescan and Settings stay in reach as you scroll.
 
@@ -46,6 +46,8 @@ From 0.16.0 on, updates require no GitHub account. Windows checks at startup and
 Coming from a private build? On Windows the old button needs GitHub CLI signed in with access to the private repository. Otherwise run the installer once over the old version. On Mac, quit Switcher and replace the old app once.
 
 ## Profiles and Code sync
+
+**0.19.5** · Automatic delivery now recognizes the message count in both expanded and collapsed Code queues. Check the conversation before retrying messages held in 0.19.4.
 
 **0.19.4** · Enable **Switch on Code usage limit** in Settings with Auto Sync. A verified quota stop can move the open task and its queue to another currently verified account. This may spend quota and change project files. Remaining quota is unknown. macOS requires Accessibility.
 
