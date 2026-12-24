@@ -4,7 +4,7 @@
 
 Windows ve macOS’ta Claude Desktop hesaplarını ayrı profillerde yönet. İzin verdiğin profiller arasında yerel Code sohbetlerini eşitle.
 
-**[Son sürümü indir](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 kurucu · 0.19.2](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.2/Multi-Claude-Switcher_0.19.2_windows_setup.exe) · [macOS Intel ve Apple Silicon · 0.19.2](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.2/Multi-Claude-Switcher_0.19.2_macos.zip)
+**[Son sürümü indir](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 kurucu · 0.19.3](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.3/Multi-Claude-Switcher_0.19.3_windows_setup.exe) · [macOS Intel ve Apple Silicon · 0.19.3](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.3/Multi-Claude-Switcher_0.19.3_macos.zip)
 
 **Hesap havuzu** · Dört hesaptan itibaren adla ara. Listeyi kaydırırken Hesap ekle, Yeniden tara ve Ayarlar yerinde kalır.
 
@@ -46,6 +46,8 @@ Alıcıda son başarılı içe aktarma saati görünür. Cihazları eşleştirdi
 Eski özel Windows sürümünde güncelleme düğmesi için GitHub CLI üzerinden özel depoya erişim gerekir. Erişimin yoksa ilk geçişte kurucuyu mevcut sürümün üzerine çalıştır. Mac’te ilk geçiş için Switcher’dan çıkıp eski uygulamanın yerine yenisini koy.
 
 ## Hesaplar ve Code eşitlemesi
+
+**0.19.3** · Son yanıtsız metin kendi hesabında kalırken tamamlanmış geçmiş eşitlenir. Sonucu Code → Ortak sohbet arşivi bölümünden kontrol edebilirsin.
 
 **Bir hesap geride kalırsa** · İşin bittiğinde Claude ve Code’dan tamamen çık. Otomatik eşitleme açıkken Switcher’ı çalışır durumda bırak. Eşitleme bitince hesabı tekrar aç. 0.19.2, geçişte arka plan işlemlerini bekler ve kapanış sonrası başarısız eşitlemeleri yeniden dener. Windows kurulumunda oturum açıldığında başlatmayı seçebilirsin.
 
