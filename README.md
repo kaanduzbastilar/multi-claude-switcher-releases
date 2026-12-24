@@ -4,7 +4,7 @@
 
 Keep Claude Desktop accounts in separate profiles on Windows and macOS. Sync local Code conversations between the profiles you choose.
 
-**[Download the latest release](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 installer · 0.19.5](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.5/Multi-Claude-Switcher_0.19.5_windows_setup.exe) · [Universal macOS ZIP · 0.19.5](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.5/Multi-Claude-Switcher_0.19.5_macos.zip)
+**[Download the latest release](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 installer · 0.19.6](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.6/Multi-Claude-Switcher_0.19.6_windows_setup.exe) · [Universal macOS ZIP · 0.19.6](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.6/Multi-Claude-Switcher_0.19.6_macos.zip)
 
 **Account list** · Search by name from four accounts onward. Add account, Rescan and Settings stay in reach as you scroll.
 
@@ -46,6 +46,8 @@ From 0.16.0 on, updates require no GitHub account. Windows checks at startup and
 Coming from a private build? On Windows the old button needs GitHub CLI signed in with access to the private repository. Otherwise run the installer once over the old version. On Mac, quit Switcher and replace the old app once.
 
 ## Profiles and Code sync
+
+**0.19.6** · With Auto Sync enabled, every switch and Claude exit checks verified local histories, including replies from a third profile. Switcher rechecks updated copies without resending queued messages.
 
 **0.19.5** · Automatic delivery now recognizes the message count in both expanded and collapsed Code queues. Check the conversation before retrying messages held in 0.19.4.
 
