@@ -4,7 +4,7 @@
 
 Keep Claude Desktop accounts in separate profiles on Windows and macOS. Sync local Code conversations between the profiles you choose.
 
-**[Download the latest release](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 installer · 0.19.9](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.9/Multi-Claude-Switcher_0.19.9_windows_setup.exe) · [Universal macOS ZIP · 0.19.9](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.9/Multi-Claude-Switcher_0.19.9_macos.zip)
+**[Download the latest release](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 installer · 0.19.10](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.10/Multi-Claude-Switcher_0.19.10_windows_setup.exe) · [Universal macOS ZIP · 0.19.10](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.10/Multi-Claude-Switcher_0.19.10_macos.zip)
 
 **Account list** · Search by name from four accounts onward. Add account, Rescan and Settings stay in reach as you scroll.
 
@@ -46,6 +46,8 @@ From 0.16.0 on, updates require no GitHub account. Windows checks at startup and
 Coming from a private build? On Windows the old button needs GitHub CLI signed in with access to the private repository. Otherwise run the installer once over the old version. On Mac, quit Switcher and replace the old app once.
 
 ## Profiles and Code sync
+
+**0.19.10** · With Claude and Code closed, sync backs up and repairs missing folder paths when linked copies share a verified history and agree on a single existing local project folder. Your project files stay in place.
 
 **0.19.9** · Turn on **Auto Sync** and **Live Code sync** in Settings. With one profile open, Switcher can copy completed Code replies and new conversations to verified inactive profiles on this computer. Pending input stays in place. Full checks still run on switch and exit.
 
