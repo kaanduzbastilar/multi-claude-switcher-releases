@@ -4,7 +4,7 @@
 
 Windows ve macOS’ta Claude Desktop hesaplarını ayrı profillerde yönet. İzin verdiğin profiller arasında yerel Code sohbetlerini eşitle.
 
-**[Son sürümü indir](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 kurucu · 0.19.10](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.10/Multi-Claude-Switcher_0.19.10_windows_setup.exe) · [macOS Intel ve Apple Silicon · 0.19.10](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.10/Multi-Claude-Switcher_0.19.10_macos.zip)
+**[Son sürümü indir](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/latest)** · [Windows x64 kurucu · 0.19.11](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.11/Multi-Claude-Switcher_0.19.11_windows_setup.exe) · [macOS Intel ve Apple Silicon · 0.19.11](https://github.com/kaanduzbastilar/multi-claude-switcher-releases/releases/download/v0.19.11/Multi-Claude-Switcher_0.19.11_macos.zip)
 
 **Hesap havuzu** · Dört hesaptan itibaren adla ara. Listeyi kaydırırken Hesap ekle, Yeniden tara ve Ayarlar yerinde kalır.
 
@@ -46,6 +46,8 @@ Alıcıda son başarılı içe aktarma saati görünür. Cihazları eşleştirdi
 Eski özel Windows sürümünde güncelleme düğmesi için GitHub CLI üzerinden özel depoya erişim gerekir. Erişimin yoksa ilk geçişte kurucuyu mevcut sürümün üzerine çalıştır. Mac’te ilk geçiş için Switcher’dan çıkıp eski uygulamanın yerine yenisini koy.
 
 ## Hesaplar ve Code eşitlemesi
+
+**0.19.11** · Claude ve Code kapalıyken eşitleme, kota hatasında kalmış kopyaları yeniden denetler. Daha önce yanıtlanmış bir mesajın kimliği, içeriği ve yanıt zinciri doğrulanırsa eksik geçmiş tamamlanır. Onarım mesaj göndermez.
 
 **0.19.10** · Claude ve Code kapalıyken eşitleme, ortak geçmişi doğrulanmış kopyalarda yalnızca bir geçerli yerel proje klasörü varsa eski ve artık bulunamayan yolları yedekleyip günceller. Proje dosyaları taşınmaz.
 
